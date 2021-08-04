@@ -29,4 +29,4 @@ This is what your region should be like now:
 
 [![](https://cdn-cf-east.streamable.com/image/33ubyj.jpg?Expires=1628354940&Signature=YelKgWB8NRgCVNVSfCGth9uhh04bdgQBX109Ny5qQz3JK4QBsfsvFsKGtwpaOFzf6m7ZhXcdWvz6g0MHPGgyLofhIii62W0mNBAiRmMztFD1vACBKX2c-S0ZRdo~X4gF4oC0utj2XHgYGxSvcpEDf6cCb8zgAT8twv6drn7sthd5ohY9XD0EwNYWp66ZDqHInsjMKof5Oh17gTWT0geQjSBwkvjc4uiryv8~tVD9k30yD8SSg34Nn5KoPTLWj3TYWLu2bOsFNmzGiGykFU7JP6Ysm8bkej~Hv6ezRstdv5pR6PNkWIHBLhD09OuT4cTDpQivZj7I9WzAHxix-JBZng__&Key-Pair-Id=APKAIEYUVEN4EVB2OKEQ?height=540)](https://streamable.com/33ubyj "")
 
-That's it! Check out the Commands and Permissions page or the [Tips](https://github.com/dkim19375/RegionBorders/wiki/Tips) page!
+That's it! Check out the [Commands and Permissions page](https://github.com/dkim19375/RegionBorders/wiki/Commands-and-Permissions) or the [Tips](https://github.com/dkim19375/RegionBorders/wiki/Tips) page!
