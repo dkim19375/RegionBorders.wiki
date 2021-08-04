@@ -5,4 +5,4 @@ If you want to see how to setup a region with some actions, click here!
 
 ## Information
 * Commands and Permissions
-* Tips
+* [Tips](https://github.com/dkim19375/RegionBorders/wiki/Tips)
