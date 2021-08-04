@@ -1,0 +1,8 @@
+This is a wiki about the plugin RegionBorders!
+
+## Quick Setup
+If you want to see how to setup a region with some actions, click here!
+
+## Information
+* Commands and Permissions
+* Tips
