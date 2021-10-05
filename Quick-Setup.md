@@ -27,6 +27,6 @@ To do this, we'll use the command: `/regionborders actions Land add leave launch
 This will create a **launch** action that activates when we **leave** the **Land** region. UP is the direction, and 1.5 is the multiplier.
 This is what your region should be like now:
 
-![](https://cdn.discordapp.com/attachments/743256557709557820/894767704542679051/vmu1b8.mp4)
+https://cdn.discordapp.com/attachments/743256557709557820/894767704542679051/vmu1b8.mp4
 
 That's it! Check out the [Commands and Permissions page](https://github.com/dkim19375/RegionBorders/wiki/Commands-and-Permissions) or the [Tips](https://github.com/dkim19375/RegionBorders/wiki/Tips) page!
